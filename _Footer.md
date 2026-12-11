@@ -1,0 +1,1 @@
+[Gettic's Game Show](https://github.com/gettic/gettics-game-show) · Guides and pictures: CC BY-NC-SA 4.0 · Software: MIT · [Full licence split](https://github.com/gettic/gettics-game-show/blob/main/LICENSE)
