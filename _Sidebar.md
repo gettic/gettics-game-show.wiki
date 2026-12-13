@@ -19,4 +19,6 @@
 - [Troubleshooting](Troubleshooting)
 - [Privacy](Privacy)
 
+**[Roadmap](Roadmap)**
+
 **[Code and downloads](https://github.com/gettic/gettics-game-show)**

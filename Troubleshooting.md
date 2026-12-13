@@ -7,9 +7,9 @@ Nothing has run on real hardware yet, so this list is short. If you hit somethin
 
 - **"Failed to connect":** hold the board's **BOOT** button while clicking Connect. Try 115200 baud, another USB
   cable or another socket.
-- **No port in the list:** the USB driver is missing, or the cable only charges. Buzzer boards use a CH340 chip and
-  the hub radio uses a CP2102. Windows usually installs both drivers by itself. If not, get them from the chip
-  makers (WCH and Silicon Labs).
+- **No port in the list:** the USB driver is missing, or the cable only charges. Buzzer boards use a CH340 chip. The
+  hub radio has a CP2102 or a CH340 chip, and both work. Windows usually installs the drivers by itself. If not,
+  get them from the chip makers (WCH and Silicon Labs).
 - **The board keeps restarting after flashing:** flash again with "Erase all" switched on. This also erases the
   pairing.
 - **Safari or Firefox:** the web flasher only works in Chrome or Edge.
@@ -23,6 +23,9 @@ More in the [flashing guide](https://github.com/gettic/gettics-game-show/blob/ma
 - **A buzzer was flashed again and won't connect:** flashing erases its pairing. Open pairing on the host
   page and pair it again.
 - **Which buzzer is which?** Use "blink" in the host page's buzzers list.
+- **Is a buzzer too far away?** Use its **Test** button in the host page (see [Signal test](Running-a-Show#signal-test)).
+- **A buzzer is plugged into the Pi to charge:** that's fine. The Pi asks each USB port who it is, so a charging
+  buzzer is never taken for the hub radio.
 - **The hub changed radio channel:** buzzers find the hub again by themselves.
 
 ## Hub

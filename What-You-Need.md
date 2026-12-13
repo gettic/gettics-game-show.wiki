@@ -17,7 +17,9 @@ and prices, is in the **[parts list](https://github.com/gettic/gettics-game-show
 - A Raspberry Pi 3 Model B (or 3B+)
 - A 2.5" SATA SSD (7 mm thick, 120 GB or more) and a short USB-to-SATA cable
 - Two microSD cards, 8 GB or more (one in the Pi, one spare)
-- An ESP32 NodeMCU board (CP2102 USB chip) as the hub radio, with a short micro-USB cable
+- An ESP32 board with an ESP32-WROOM-32U module (external antenna socket, CP2102 or CH340 USB chip) as the hub
+  radio, with a short micro-USB cable
+- A 2.4 GHz flexible sticker antenna with a u.FL plug, for the hub radio
 - A 2" ST7789 screen (240x320), like the Waveshare "2inch LCD Module"
 - A USB-C panel socket, a rocker switch, a micro-USB plug with screw terminals and two 90-degree USB-A adapters
 - A 5 V 3 A USB-C power supply and an HDMI cable to the stage screen

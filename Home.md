@@ -8,7 +8,7 @@ Wireless game show buzzers for a LAN party stage. It's open source, so you can b
 
 ![The buzzer parts](https://raw.githubusercontent.com/gettic/gettics-game-show/main/docs/img/buzzer_01_parts.png)
 
-> **Status: v0.2.0.** The software, firmware and case designs are written and tested on a PC, but **nothing has run
+> **Status: v0.3.0.** The software, firmware and case designs are written and tested on a PC, but **nothing has run
 > on real hardware yet**: no Pi, no ESP32 board, no printed case, and nobody has built one from the guides yet.
 > Expect things to need fixing when they meet the real parts.
 
@@ -44,4 +44,4 @@ The full step-by-step guides live in the repository's
 [docs folder](https://github.com/gettic/gettics-game-show/blob/main/docs/README.md). These wiki pages give the short
 version and link there.
 
-More game modes are coming in a later version.
+What's done and what's planned next is on the [Roadmap](Roadmap).
